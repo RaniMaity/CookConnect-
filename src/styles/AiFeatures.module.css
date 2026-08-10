@@ -1,0 +1,141 @@
+/* ==========================================
+   AI Recipe Card
+========================================== */
+
+.aiCard {
+  position: relative;
+  overflow: hidden;
+
+  background: #294d3b;
+
+  transition: all 0.35s ease;
+}
+
+/* .aiCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(23, 49, 36, 0.18);
+} */
+
+/* Soft Glow */
+
+.aiCard::before {
+  content: "";
+
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  top: -120px;
+  right: -120px;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.06);
+
+  filter: blur(10px);
+
+  z-index: 0;
+}
+
+
+.aiCard > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================
+   Feature Cards
+========================================== */
+
+.featureCard {
+  display: flex;
+  align-items: flex-start;
+
+  padding: 28px;
+
+  border-radius: 22px;
+
+  background: white;
+
+  transition: all .3s ease;
+}
+
+.featureCard:hover {
+  transform: translateX(6px);
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+}
+
+/* ==========================================
+   Icon Box
+========================================== */
+
+.iconBox {
+  width: 58px;
+  height: 58px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: #f8f9fa;
+
+  transition: all .3s ease;
+}
+
+.featureCard:hover .iconBox {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+/* ==========================================
+   Dark Theme
+========================================== */
+
+:global(.dark) .featureCard {
+  background: #18181b;
+}
+
+:global(.dark) .iconBox {
+  background: #27272a;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width:1024px) {
+
+  .featureCard {
+    padding: 24px;
+  }
+
+}
+
+@media (max-width:768px) {
+
+  .aiCard {
+    padding: 28px;
+  }
+
+  .featureCard {
+    padding: 22px;
+  }
+
+}
+
+@media (max-width:640px) {
+
+  .featureCard {
+    flex-direction: column;
+  }
+
+  .iconBox {
+    margin-bottom: 18px;
+  }
+
+}

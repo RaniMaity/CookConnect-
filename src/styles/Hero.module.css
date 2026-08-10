@@ -1,0 +1,39 @@
+/* Glossy Light Sweep Animation for Get Started Button */
+.lightSweepButton {
+  position: relative;
+  overflow: hidden;
+}
+
+.lightSweepButton::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -150%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: rotate(25deg);
+  animation: shineSweep 5.5s infinite ease-in-out;
+}
+
+@keyframes shineSweep {
+  0%, 70% {
+    left: -150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Image Wrapper Optimization */
+.imageWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

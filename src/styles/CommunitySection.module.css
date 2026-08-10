@@ -1,0 +1,126 @@
+/* ==========================================
+   Community Wrapper
+========================================== */
+
+.wrapper {
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #173124 0%,
+    #214234 100%
+  );
+
+  transition: all .35s ease;
+}
+
+.wrapper:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 30px 70px rgba(23, 49, 36, .18);
+}
+
+/* ==========================================
+   Glow Effect
+========================================== */
+
+.wrapper::before {
+  content: "";
+
+  position: absolute;
+
+  width: 340px;
+  height: 340px;
+
+  left: -120px;
+  top: -120px;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,.06);
+
+  filter: blur(15px);
+}
+
+.wrapper::after {
+  content: "";
+
+  position: absolute;
+
+  width: 320px;
+  height: 320px;
+
+  right: -100px;
+  bottom: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(199,109,31,.18);
+
+  filter: blur(70px);
+}
+
+/* ==========================================
+   Avatar
+========================================== */
+
+.avatar {
+  transition: all .3s ease;
+}
+
+.avatar:hover {
+  transform: translateY(-6px) scale(1.06);
+}
+
+/* ==========================================
+   Rating Stars
+========================================== */
+
+.star {
+  transition: transform .25s ease;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+/* ==========================================
+   Verified Row
+========================================== */
+
+.verified {
+  transition: all .3s ease;
+}
+
+.verified:hover {
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width:1024px){
+
+.wrapper{
+padding:70px 40px;
+}
+
+}
+
+@media (max-width:768px){
+
+.wrapper{
+padding:60px 28px;
+}
+
+}
+
+@media (max-width:640px){
+
+.wrapper{
+padding:50px 20px;
+}
+
+}

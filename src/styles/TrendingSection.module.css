@@ -1,0 +1,146 @@
+/* ===============================
+   Swiper Navigation
+================================= */
+
+.navigationButton {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #d1d5db;
+  border-radius: 9999px;
+
+  background: #ffffff;
+  color: #173124;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.navigationButton:hover {
+  background: #173124;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+:global(.dark) .navigationButton {
+  background: #27272a;
+  border-color: #3f3f46;
+  color: #ffffff;
+}
+
+:global(.dark) .navigationButton:hover {
+  background: #173124;
+}
+
+/* ===============================
+   Swiper Global Classes
+================================= */
+
+:global(.swiper) {
+  overflow: hidden;
+  padding-bottom: 10px;
+}
+
+:global(.swiper-slide) {
+  height: auto;
+}
+
+/* ===============================
+   Recipe Card
+================================= */
+
+.card {
+  height: 100%;
+  transition: all 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===============================
+   Recipe Image
+================================= */
+
+.image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.08);
+}
+
+/* ===============================
+   Rating Badge
+================================= */
+
+.ratingBadge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 12px;
+
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  color: #173124;
+}
+
+:global(.dark) .ratingBadge {
+  background: rgba(39, 39, 42, 0.95);
+  color: #ffffff;
+}
+
+/* ===============================
+   CTA Button
+================================= */
+
+.ctaButton {
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   Responsive
+================================= */
+
+@media (max-width: 768px) {
+  .image {
+    height: 220px;
+  }
+}
+
+@media (max-width: 640px) {
+  .image {
+    height: 210px;
+  }
+
+  .ratingBadge {
+    top: 12px;
+    right: 12px;
+  }
+}

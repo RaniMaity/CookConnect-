@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">User avatar placeholder</title>
+  <desc id="desc">A generic user silhouette on a green background.</desc>
+  <rect width="160" height="160" rx="80" fill="#dcefe3"/>
+  <circle cx="80" cy="61" r="29" fill="#5c9270"/>
+  <path d="M24 151c7-37 30-56 56-56s49 19 56 56" fill="#5c9270"/>
+</svg>

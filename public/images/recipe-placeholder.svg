@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Recipe placeholder</title>
+  <desc id="desc">A warm illustration of a plated meal.</desc>
+  <rect width="800" height="600" fill="#f5ead8"/>
+  <circle cx="400" cy="300" r="214" fill="#dcae75"/>
+  <circle cx="400" cy="300" r="184" fill="#fffaf0"/>
+  <circle cx="400" cy="300" r="136" fill="#df6b45"/>
+  <path d="M296 329c44-104 156-119 213-44 31 41 15 96-31 126-79 51-171 10-182-82Z" fill="#f4c95d"/>
+  <path d="M334 257c31 14 52 37 66 69M457 241c-24 29-36 61-35 95M498 352c-37-4-68 5-93 29" stroke="#477a4b" stroke-width="21" stroke-linecap="round" fill="none"/>
+  <circle cx="333" cy="372" r="15" fill="#f8f0d5"/><circle cx="469" cy="290" r="15" fill="#f8f0d5"/>
+</svg>

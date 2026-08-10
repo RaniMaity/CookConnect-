@@ -1,0 +1,84 @@
+/* ================= Wrapper ================= */
+
+.wrapper {
+  border: 1px solid #ddd7cf;
+  border-radius: 28px;
+  background: #ffffff;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ================= Review Card ================= */
+
+
+
+/* ================= Floating Timer ================= */
+
+.timerBadge {
+  position: fixed;
+  right: 28px;
+  bottom: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #173124;
+  color: #fff;
+
+  padding: 14px 24px;
+
+  border-radius: 14px;
+
+  box-shadow: 0 16px 40px rgba(23, 49, 36, 0.25);
+
+  z-index: 50;
+}
+
+.timerText {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 1024px) {
+  .wrapper {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 1.2rem;
+  }
+
+  .reviewHeader {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .name {
+    font-size: 18px;
+  }
+
+  .reviewText {
+    font-size: 15px;
+  }
+
+  .timerBadge {
+    right: 16px;
+    left: 16px;
+    bottom: 16px;
+    justify-content: center;
+  }
+}
+.thumbnail {
+  position: relative;
+  width: 120px;
+  height: 82px;
+  margin-top: 22px;
+  overflow: hidden;
+  border-radius: 14px;
+}

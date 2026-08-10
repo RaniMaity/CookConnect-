@@ -1,0 +1,71 @@
+.imageWrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageWrapper::before {
+  content: "";
+  position: absolute;
+  width: 620px;
+  height: 620px;
+  border-radius: 9999px;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.45) 0%,
+    rgba(255, 255, 255, 0.18) 40%,
+    rgba(255, 255, 255, 0) 75%
+  );
+
+  filter: blur(30px);
+  z-index: 0;
+}
+
+.imageWrapper::after {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 9999px;
+
+  background: rgba(0, 0, 0, 0.18);
+  filter: blur(45px);
+
+  z-index: -1;
+}
+
+.imageWrapper img {
+  animation: floatImage 4.5s ease-in-out infinite;
+  filter: drop-shadow(0 25px 55px rgba(0, 0, 0, 0.25));
+}
+
+@keyframes floatImage {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Dark Theme */
+
+:global(.dark) .imageWrapper::before {
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.03) 45%,
+    transparent 80%
+  );
+}
+
+:global(.dark) .imageWrapper::after {
+  background: rgba(0, 0, 0, 0.5);
+}

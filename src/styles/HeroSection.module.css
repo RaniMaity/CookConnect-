@@ -1,0 +1,445 @@
+/* ===========================================
+   MEDIA CARD
+=========================================== */
+
+.mediaCard {
+  position: relative;
+  width: 100%;
+  height: 460px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #111827;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+  isolation: isolate;
+}
+
+/* ===========================================
+   IMAGE / VIDEO
+=========================================== */
+
+.image,
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+
+.mediaCard:hover .image,
+.mediaCard:hover .video {
+  transform: scale(1.03);
+}
+
+/* ===========================================
+   OVERLAY
+=========================================== */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+      to top,
+      rgba(0,0,0,.62) 0%,
+      rgba(0,0,0,.20) 40%,
+      rgba(0,0,0,.02) 100%
+  );
+  z-index: 2;
+}
+
+/* ===========================================
+   PLAY BUTTON
+=========================================== */
+
+.playButton {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.playCircle {
+  width: 92px;
+  height: 92px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  backdrop-filter: blur(18px);
+  background: rgba(255,255,255,.20);
+  border: 1px solid rgba(255,255,255,.25);
+  transition: .35s;
+}
+
+.playCircle:hover {
+  transform: scale(1.08);
+  background: rgba(255,255,255,.28);
+}
+
+/* ===========================================
+   BOTTOM CONTENT
+=========================================== */
+
+.bottomContent {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: 26px;
+  z-index: 10;
+  color: white;
+}
+
+/* ===========================================
+   BADGES
+=========================================== */
+
+.badges {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.trending {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  background: #F59E0B;
+  color: #111827;
+  font-weight: 600;
+}
+
+.skill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  background: rgba(255,255,255,.18);
+  color: white;
+  backdrop-filter: blur(12px);
+}
+
+/* ===========================================
+   TITLE
+=========================================== */
+
+.recipeTitle {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+/* ===========================================
+   META
+=========================================== */
+
+.meta {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  font-size: 15px;
+  color: rgba(255,255,255,.92);
+}
+
+.meta span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media (max-width: 1024px) {
+  .mediaCard {
+    height: 400px;
+  }
+  .recipeTitle {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mediaCard {
+    height: 320px;
+    border-radius: 22px;
+  }
+  .bottomContent {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+  .recipeTitle {
+    font-size: 22px;
+  }
+  .playCircle {
+    width: 76px;
+    height: 76px;
+  }
+  .meta {
+    gap: 18px;
+    font-size: 14px;
+  }
+}
+
+/* ===========================================
+   NUTRITION CARD
+=========================================== */
+
+.nutritionCard {
+  display: flex;
+  flex-direction: column;
+  height: 460px;
+  padding: 28px;
+  border-radius: 28px;
+  background: #ffffff;
+  border: 1px solid #eef1f4;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  transition: all 0.3s ease;
+}
+
+.nutritionCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+/* ===========================================
+   HEADER
+=========================================== */
+
+.nutritionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.nutritionHeader h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #173124;
+}
+
+/* ===========================================
+   PROGRESS ITEM
+=========================================== */
+
+.progressItem {
+  margin-bottom: 22px;
+}
+
+.progressTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.progressTop span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.progressTop strong {
+  font-size: 15px;
+  color: #173124;
+  font-weight: 700;
+}
+
+/* ===========================================
+   PROGRESS BAR
+=========================================== */
+
+.progressBar,
+.orangeBar,
+.brownBar,
+.grayBar {
+  height: 6px !important;
+  border-radius: 999px;
+}
+
+.progressBar {
+  background: #edf2f7;
+}
+
+.orangeBar {
+  background: #edf2f7;
+}
+
+.brownBar {
+  background: #edf2f7;
+}
+
+.grayBar {
+  background: #edf2f7;
+}
+
+.progressBar :global(div) {
+  background: #16a34a;
+}
+
+.orangeBar :global(div) {
+  background: #f59e0b;
+}
+
+.brownBar :global(div) {
+  background: #8b5e3c;
+}
+
+.grayBar :global(div) {
+  background: #64748b;
+}
+
+/* ===========================================
+   INVENTORY
+=========================================== */
+
+.inventoryBox {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid #e6ebef;
+  background: #f8faf9;
+}
+
+.inventoryIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.inventoryBox h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #173124;
+}
+
+.inventoryBox p {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+/* ===========================================
+   DARK MODE
+=========================================== */
+
+:global(.dark) .nutritionCard {
+  background: #18181b;
+  border-color: #27272a;
+  box-shadow: none;
+}
+
+:global(.dark) .nutritionHeader h3,
+:global(.dark) .progressTop strong,
+:global(.dark) .inventoryBox h4 {
+  color: #fafafa;
+}
+
+:global(.dark) .progressTop span,
+:global(.dark) .inventoryBox p {
+  color: #a1a1aa;
+}
+
+:global(.dark) .inventoryBox {
+  background: #27272a;
+  border-color: #3f3f46;
+}
+
+:global(.dark) .inventoryIcon {
+  background: #14532d;
+  color: #86efac;
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media (max-width: 1024px) {
+  .nutritionCard {
+    height: auto;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nutritionCard {
+    border-radius: 22px;
+    padding: 20px;
+  }
+  .nutritionHeader {
+    margin-bottom: 22px;
+  }
+  .inventoryBox {
+    padding: 16px;
+  }
+}
+
+/* ===========================
+   Top Action Buttons
+=========================== */
+
+.topActions {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 20;
+}
+
+.actionButton {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 999px !important;
+  background: rgba(255,255,255,.18) !important;
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,.20) !important;
+  
+  /* 🟢 Fix: Removed !important so Tailwind text color classes can override properly */
+  color: white;
+
+  transition: all .25s ease;
+}
+
+.actionButton:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,.28) !important;
+  border-color: rgba(255,255,255,.35) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.20);
+}
+
+.actionButton svg {
+  transition: .25s;
+}
+
+.actionButton:hover svg {
+  transform: scale(1.08);
+}
+
+@media (max-width: 768px) {
+  .topActions {
+    top: 16px;
+    right: 16px;
+    gap: 8px;
+  }
+  .actionButton {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
